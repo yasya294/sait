@@ -1,0 +1,46 @@
+body {
+    background-color: lightskyblue;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTic8IxmXlVMVMWfddx8aYJPA7abOupoxruwqSofry8bQ&s=10") ;
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-attachment: fixed;
+}
+p{
+    font-size: 0.8in;
+    color: #b8e8ff;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH3YxIOmUXwO-OSogGqkYVANuBTrbq3vk_DsFFrxGFIg&s=10");
+}
+div{
+    width: 400px;
+    height: 400px;
+    margin: 30px;
+}
+#d1{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqF_QlZ0WcwX3JAeriReZKbmMnEa64M1PEg-IXMLZIew&s=10");
+    background-size: cover;
+    border: 30px groove blueviolet;
+}
+#d2{
+    border-width: 30px;
+    border-style: solid;
+    border-image: linear-gradient(#000080,#1f90ff) 30; 
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCsnCfi5H3-_9ip-fPFUjG58_J0L2G1Q0cTSC4q9nn4A&s=10);
+}
+img{
+    margin: auto;
+    display: flex;
+}
+#img1{
+    width: 50%;
+    margin-bottom: 50px;
+    border-radius: 50%;
+    box-shadow: 10px 10px rgb(97, 97, 225);
+}
+#img2{
+    width: 400px;
+    border-width: 30px; 
+    border-style: solid;
+    border-image: repeating-linear-gradient(450mg, blue, lim) 36;
+    box-shadow: rgba(16, 38, 75, 0.4) 5px 5px, rgba(12, 49, 66, 0.3) 10px 10px, rgba(16, 47, 73, 0.2) 15px 15px, rgba(15, 58, 73, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+}

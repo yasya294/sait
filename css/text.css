@@ -1,0 +1,26 @@
+body{
+    background-color: bisque;
+}
+h1{
+    font-family:'Linux Libertine','Georgia','Source Serif 4',serif;
+    line-height: 1.375;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-align: center;
+}
+h2{
+    color: green;
+}
+p{
+    text-align: justify;
+    font-family: sans-serif;
+    line-height: 24px;
+}
+.fr{
+    border: solid cornflowerblue 1px;
+    float: right;
+    padding: 5px;
+}
+.fr img{
+    width: 300px;
+}

@@ -1,0 +1,40 @@
+body {
+    background-color: indigo;
+}
+
+p {
+    text-align: center;
+    font-size: 50px;
+    color: navy;
+    background-color: mediumorchid;
+}
+
+table {
+    border: 5px double mediumblue;
+    font-size: 24px;
+    width: 50%;
+    margin: auto;
+    color: #ffff;
+}
+
+th,td{
+    border: 1px solid mediumblue;
+    width: 25%;
+}
+tr:hover{
+background-color: blue;
+}
+td:hover{
+    color: blueviolet;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.0em;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8P1Gq7Ap5MRsrZXm15iI_tgMz6llTWlheFaVBGQ2Sxg&s=10");
+}
+tr:nth-child(odd){
+    background-color: mediumorchid;
+}
+tr:nth-child(even){
+    background-color: mediumpurple;
+}

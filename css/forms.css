@@ -1,21 +1,21 @@
 body {
-    background-color: lightblue;
+    background-color: royalblue;
 }
 
 p {
     font-size: 50px;
-    background-color: aqua;
-    color: darkviolet;
+    background-color:navy;
+    color: dodgerbluet;
 }
 
 form {
     font-size: 24px;
-    color: blueviolet;
+    color: navy;
 }
 
 input {
     font-size: 24px;
-    color: darkviolet;
+    color: navyt;
 }
 
 .box {

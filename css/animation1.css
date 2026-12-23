@@ -1,0 +1,285 @@
+p{
+            font-size: 50px;
+            color: deepskyblue;
+            background-color:navy ;
+            text-align: center;
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+        }
+        .d1{
+            animation-name: example1;
+            animation-duration: 5s;
+        }
+        @keyframes example1{
+            from{background-color: deeppink; }
+            to{background-color: lightblue;}
+        }
+        .d2{
+            animation-name: example2;
+            animation-duration: 5s;
+        }
+        @keyframes example2{
+            0%{background-color: deeppink; }
+            25%{background-color: lightblue;}
+            50%{background-color: burlywood; }
+            75%{background-color: khaki;}
+            100%{background-color: seagreen; }
+        }
+        .d3{
+            position: relative;
+            animation-name: example3;
+            animation-duration: 5s;
+        }
+        @keyframes example3{
+            0%{background-color: deeppink; left: 0px;top: 0px; }
+            25%{background-color: lightblue; left: 400px;top: 0px; }
+            50%{background-color: burlywood; left: 400px;top: 400px;}
+            75%{background-color: khaki; left: 0px;top: 400px};
+            100%{background-color: khaki ; left: 0px;top: 0px;}
+            }
+        .d4{
+            position: relative;
+            animation-name: example4;
+            animation-duration: 5s;
+            animation-delay: 2s;
+         }
+        @keyframes example4{
+            0%{background-color: deeppink; left: 0px;top: 0px; }
+            25%{background-color: lightblue; left: 400px;top: 0px;}
+            50%{background-color: burlywood; left: 400px;top: 400px;}
+            75%{background-color: khaki; left: 0px;top: 400px;}
+            100%{background-color: seagreen; left: 0px;top: 0px;}
+        }
+        .d5{
+            position: relative;
+            animation-name: example5;
+            animation-duration: 5s;
+             animation-delay: -2s;
+        }
+       
+    
+        @keyframes example5{
+            0%{background-color: deeppink; left: 0px;top: 0px; }
+            25%{background-color: lightblue; left: 400px;top: 0px;}
+            50%{background-color: burlywood; left: 400px;top: 400px;}
+            75%{background-color: khaki; left: 0px;top: 400px;}
+            100%{background-color: seagreen; left: 0px;top: 0px;}
+        }
+        .d6{
+            position: relative;
+            animation-name: example6;
+            animation-duration: 5s;
+        }
+        @keyframes example6{
+            0%{background-color: deeppink; left: 0px;top: 0px; }
+            25%{background-color: lightblue; left: 400px;top: 0px;}
+            50%{background-color: burlywood; left: 400px;top: 400px;}
+            75%{background-color: khaki; left: 0px;top: 400px;}
+            100%{background-color: seagreen; left: 0px;top: 0px;}
+        }
+        .d7{
+            position: relative;
+            animation-name: example7;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes example7{
+            0%{background-color: deeppink; left: 0px;top: 0px; }
+            25%{background-color: lightblue; left: 400px;top: 0px;}
+            50%{background-color: burlywood; left: 400px;top: 400px;}
+            75%{background-color: khaki; left: 0px;top: 400px;}
+            100%{background-color: seagreen; left: 0px;top: 0px;}
+        }
+        .d8{
+            position: relative;
+            animation-name: example8;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: reverse;
+        }
+        @keyframes example8{
+        0%{background-color: deeppink; left: 0px; top: 0px;}
+        25%{background-color: lightblue; left: 400px; top: 0px;}
+        50%{background-color: burlywood; left: 400px; top: 400px;}
+        75%{background-color: khaki; left: 0px; top: 400px;}
+        100%{background-color: seagreen; left: 0px; top: 0px;}
+}
+       .d9{
+            position: relative;
+            animation-name: example9;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+        @keyframes example9{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            25%{background-color: lightblue; left: 400px; top: 0px;}
+            50%{background-color: burlywood; left: 400px; top: 400px;}
+            75%{background-color: khaki; left: 0px; top: 400px;}
+            100%{background-color: seagreen; left: 0px; top: 0px;}
+        }.d10{
+            position: relative;
+            animation-name: example10;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+        }
+        @keyframes example10{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            25%{background-color: lightblue; left: 400px; top: 0px;}
+            50%{background-color: burlywood; left: 400px; top: 400px;}
+            75%{background-color: khaki; left: 0px; top: 400px;}
+            100%{background-color: seagreen; left: 0px; top: 0px;}
+        }
+
+        .d11{
+            position: relative;
+            animation-name: example11;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: linear;
+        }
+        @keyframes example11{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .d11{
+            position: relative;
+            animation-name: example11;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: linear;
+        }
+
+        @keyframes example11{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+        .d12{
+            position: relative;
+            animation-name: example12;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease;
+        }
+        @keyframes example12{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .d13{
+            position: relative;
+            animation-name: example13;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-in;
+        }
+        @keyframes example13{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .d14{
+            position: relative;
+            animation-name: example14;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-out;
+        }
+
+        @keyframes example14{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+        .d15{
+            position: relative;
+            animation-name: example15;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-in-out;
+        }
+
+        @keyframes example15{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .d16{
+            position: relative;
+            animation-name: example16;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: cubic-bezier(1,2,2,2);
+        }
+        @keyframes example16{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        @keyframes example17{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .d17{
+            position: relative;
+            animation: example17 5s linear infinite alternate-reverse;
+            border-radius: 50%;
+        }
+        .d18{
+            position: relative;
+            animation-name: example18;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: cubic-bezier(1,2,2,2);
+            border-radius: 25%;
+            border: double 5px green;
+        }
+
+        @keyframes example18{
+            0%{background-color: deeppink; left: 0px; top: 0px;}
+            100%{background-color: seagreen; left: 800px; top: 0px;}
+        }
+
+        .uk{
+            width: 50%;
+            font-size: 200px;
+            font-weight: bolder;
+            animation: uk 2s infinite;
+            background-image: url("https://static.vecteezy.com/...");
+            background-clip: text;
+            color: transparent;
+            background-size: cover;
+            background-position: 0 -20px;
+            position: relative;
+            right: 0%;
+        }
+        .uk{
+            background-position: 0 -20px;
+            position: relative;
+            right: 0%;
+        }
+
+        @keyframes uk{
+            0%{
+                transform: scale(1.0);
+            }
+            50%{
+                transform: scale(1.1) translate(5%);
+            }
+            100%{
+                transform: scale(1.0);
+            }
+        }
